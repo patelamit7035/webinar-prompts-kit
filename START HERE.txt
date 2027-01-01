@@ -12,6 +12,7 @@ How to start
 3. Choose this folder as the working folder.
 4. Type: Follow Prompt 1 fully. Start now.
 5. Turn on your mic and answer the 7 questions in your own language: Hindi, English, Marathi, Gujarati or any other.
+   Short of time? Say "short" and talk for 1 minute. Claude writes all 7 answers, and you only check and correct them.
 
 After the PPT
 - Something not right? Say what to change.

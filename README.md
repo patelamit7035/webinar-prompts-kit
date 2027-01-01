@@ -10,6 +10,8 @@ Open a new chat in Claude Code (in the Claude desktop app), choose an empty fold
 
 Turn on your mic and answer the 7 questions in your own language: Hindi, English, Marathi, Gujarati or any other.
 
+Short of time? Say **"short"** and talk for 1 minute. Claude writes all 7 answers, also from what it already knows about you, and you only check and correct them.
+
 | Step | Type this | You get |
 |---|---|---|
 | 1 | Follow Prompt 1 fully. Start now. | The full PPT, and a script for every slide |
