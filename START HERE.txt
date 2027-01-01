@@ -1,0 +1,22 @@
+START HERE
+
+What is in this folder
+- Prompt 1 - PPT and Script: makes the full webinar PPT and the script from your spoken answers
+- Prompt 2 - Voice and Short Clip: checks the PPT, sets the voice and makes one short clip
+- Prompt 3 - Full Webinar Video: makes the full automated webinar video
+- Webinar Kit: ready graphics and video tools. Claude uses them by itself. Do not move or rename this folder.
+
+How to start
+1. If this came as a zip file, open (unzip) it first.
+2. Open Claude Code in the Claude desktop app and start a new chat.
+3. Choose this folder as the working folder.
+4. Type: Follow Prompt 1 fully. Start now.
+5. Turn on your mic and answer the 7 questions.
+
+After the PPT
+- Something not right? Say what to change.
+- All good? Say: PPT final
+- Then type: Follow Prompt 2 fully. Start now.
+- After you approve the short clip, type: Follow Prompt 3 fully. Start now.
+
+Do one prompt at a time. Never type a password or a card number in the chat.
