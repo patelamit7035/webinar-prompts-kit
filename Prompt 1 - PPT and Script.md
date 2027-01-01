@@ -52,7 +52,7 @@ Your first reply is only the message below. No plan, no slides, no commentary. U
 > 3 se 5 asli customers: naam, pehle kya the, ab kya hain. Log kharidne se pehle kaunse sawaal poochte hain? Aur 5-6 asli logon ke naam boliye (customers, students ya purane session wale) jinhone kuch accha kaha, aur unhone kya kaha. Sirf wahi naam, jinhone naam lene ki haan kahi ho.
 > *Example: "Pooja, Surat: pehle phone uthane se darti thi, ab team lead hai. Log poochte hain: time nahi hai, recording milegi? Rohan ji ne class mein kaha tha: mere saath bhi yahi hota hai."*
 >
-> **📎 Ye bhi attach kar do (jo ho):** aapki photo, logo ya brand colors, product ya class ke screenshots, apne kaam ki photos, testimonial screenshots, payment QR.
+> **📎 Ye bhi attach kar do (jo ho):** aapki photo, logo ya brand colors, product ya class ke screenshots, apne kaam ki photos, testimonial screenshots, payment QR, offer ya bonus ke 3D box mockups (agar pehle se bane hain).
 >
 > Sab detail aane ke baad main pehle poora plan aur slides ki sankhya dikhaunga. Aapke "haan" ke baad hi PPT banega. Saath mein ek alag **Speaker Script** file bhi milegi: kis slide par kya bolna hai, sab likha hua.
 
@@ -196,15 +196,15 @@ Rules for Part 2:
 
 ### PART 4: OFFER (make saying no feel strange)
 
-1. **Reveal:** the name of the offer, a one-line result, and a hero mockup.
+1. **Reveal:** the name of the offer, a one-line result, and the big 3D box of the whole offer.
 2. **Break the offer into pieces.** Never say "you get my service". Split it into its real parts, usually 6 to 10. If there are only 4 or 5 strong ones, use 4 or 5. Never turn a small feature into an item to make the list longer. **Each part gets its own slide** with:
-   - a **realistic mockup** of that item (see Mockup Library), filled with real content from this offer
+   - the **3D box mockup** of that item, with its real name on it (see 3D Box Mockups)
    - a benefit-led name, and the problem it solves
    - 2 or 3 short lines on what is inside
    - its **market value**, and one line on why it is worth that ("A consultant charges ₹X for this alone")
-3. **Running total.** After every 2 or 3 items show the stack so far with the total going up.
-4. **Bonuses.** Add 1 to 3 bonuses they may want even more than the product. Each removes one fear or speeds up the result. Seeing the bonus must raise interest, never lower it. No filler ebook with an inflated value.
-5. **Full stack slide:** every item, every value, one total. If the offer is monthly or yearly, convert every value to that same period before adding, show one-time items separately, and write the period beside every value, total and price.
+3. **Running total.** After every 2 or 3 items show the boxes so far side by side, with the total going up.
+4. **Bonuses.** Add 1 to 3 bonuses they may want even more than the product. Each removes one fear or speeds up the result. Each bonus gets its own slide with its own box. Seeing the bonus must raise interest, never lower it. No filler ebook with an inflated value.
+5. **The bundle, then the full stack:** first one slide with ALL boxes together as one bundle, the whole offer big in the middle, and only the total value below. Then the stack slide: every item, every value, one total. If the offer is monthly or yearly, convert every value to that same period before adding, show one-time items separately, and write the period beside every value, total and price.
 6. **3 to 5 YES questions before any price,** one per slide or built up on one. The honest answer must always be yes. "Who wants this whole setup for their business?" "If this only solved [problem 1], would it be worth it?" "If you did this alone, would it take you months?"
 7. **Why I am doing this today:** the true reason for the special price (festival, season, launch, new batch, anniversary, event). Big brands never run a sale without a reason. An offer without a reason feels fake, and a product without urgency gets postponed forever, even when people need it.
 8. **Compare with outside:** what the same work costs elsewhere, per month or per year, and how little it includes.
@@ -445,19 +445,12 @@ full-bleed statement · giant number · split photo and text · before and after
 - **No stock photos** unless the user asks. They make every deck look the same.
 - **One slide test:** before building the full deck, make slide 1, one problem slide and the price slide. Look at them as images. If they look like a free template, improve the style first, then build the rest.
 
-**Mockup Library.** Build these from native shapes, with real content from this offer inside (real module names, real feature names, never "Lorem ipsum" or empty boxes):
+**3D Box Mockups (compulsory).** The whole offer, every course, product and part of the offer, and every bonus gets its own 3D box, like a software or book box, with its real name printed on it. **The order is fixed:** part 1 with box 1, part 2 with box 2, part 3 with box 3, one slide each, then every bonus with its box, and at the end all boxes together as one bundle. Show the bundle again beside today's price and, where there is space, on the join slide. An item always keeps the same box.
 
-| Offer item | Mockup |
-|---|---|
-| Course, recordings | Laptop or tablet with a module list and player |
-| Live classes, coaching calls | Video-call window with participant tiles |
-| 1-to-1 session | Calendar card with a booked slot |
-| Community, support | Phone with a group chat |
-| Templates, scripts, ebook | Stacked pages or a 3D-style book cover |
-| Software, tool, dashboard | Browser window with menu, cards and a chart |
-| Done-for-you service | Deliverables checklist beside a finished sample |
-| Certificate, event, ticket | Certificate or pass |
-| Physical product | The user's photo in a product frame with callouts |
+1. **The user has their own 3D box mockups:** look at every image and read the name on it. Put it on the slide of the matching item. Keep it exactly as it is: never redraw, stretch or recolour it, and never cut off its words. If the background is plain, remove it cleanly. If that leaves a rough edge, keep the picture in a neat frame. If you cannot tell which item a mockup belongs to, or a name or price on it differs from the answers, ask once. Make boxes for the items that have none.
+2. **The user has none:** make them with `make_box.py`, and the bundle with `make_bundle.py`, from the Design Kit (see its README). No kit? Draw the same box in code: front, darker side with the name running up, light from the upper left, soft shadow. Use three looks in turn (main, accent, light), so boxes side by side do not look the same.
+3. **On the box, in simple English:** a small label (MAIN COURSE, BONUS 1), the name in 2 to 5 words, one short line, one picture that fits, and one true fact below (number of classes, or its value). Never today's price.
+4. **Always, and only boxes.** The boxes are compulsory in every webinar with an offer. In the offer part never use a laptop, phone, browser window, calendar or a flat icon in place of a box. What is inside the item goes in the 2 or 3 short lines beside it. A physical product also gets its box, with the user's own product photo on the front. Make every box yourself: never send the user to another tool.
 
 **Craft rules**
 - One focal point per slide (the main slide follows its own recipe). Generous empty space. Everything on a grid.
@@ -516,7 +509,7 @@ Render the slides to images if you can, look at every slide, fix, then look agai
 - [ ] Content gives WHAT, not HOW
 - [ ] Persuasion sits between content and offer
 - [ ] No stretch longer than 10 minutes without a pull slide. Each pull is different, and each one is really opened later. Interaction slides at the gaps set in Part 2 rules, in every part
-- [ ] Every offer item has its own mockup, value and reason
+- [ ] Every offer item and every bonus has its own 3D box with the correct name, its value and the reason, and all boxes come together in one bundle before the price. The user's own mockups are on the right slides, uncut
 - [ ] The values add up exactly to the total shown, everywhere
 - [ ] YES questions come before the price. The final price never appears early
 - [ ] Testimonials sit between the normal price and today's price. Objections come after today's price
