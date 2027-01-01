@@ -1,0 +1,48 @@
+{
+ "deck": "deck.pptx",
+ "language": "hi",
+ "presenter": "me.png",
+ "output": "clip.mp4",
+ "look": {
+  "caption": {"text": "#FFFFFF", "active": "#FFCD3C", "pill": "#0A1813"},
+  "pencil": {"on_dark": "#FFCD3C", "on_light": "#1C54D6", "red": "#DE1E3C", "green": "#176E4E"},
+  "photo_background": "#1D5C46",
+  "panel": {"background": "#12382D", "text": "#FFFFFF", "accent": "#F7B733"}
+ },
+ "voice": [
+  {"file": "block-01.wav", "slides": [1, 2]},
+  {"file": "block-02.wav", "slides": [7]}
+ ],
+ "qr": {"image": "payment-qr.png", "link": "short.link/join", "name": "Offer name", "amount": "₹500", "amount_note": "token, pay now", "after": "Then we call you to fix the date", "place": "shape: QR"},
+ "slides": [
+  {
+   "slide": 1, "mood": "up",
+   "say": "ऑर्डर आया। कस्टमर खुश। [pause] फिर दूसरा ऑर्डर? [wait 2 seconds] वो आया ही नहीं।",
+   "caption": "Order aaya. Customer khush. [pause] Phir doosra order? [wait 2 seconds] Wo aaya hi nahi.",
+   "show": [{"what": "card: THE COST", "on": "Phir doosra"}],
+   "pencil": [
+    {"do": "underline", "at": "One Order", "on": "Order aaya"},
+    {"do": "write", "text": "0 repeat", "on": "aaya hi nahi"}
+   ]
+  },
+  {
+   "slide": 2,
+   "say": "आपके साथ भी हुआ है? चैट में येस लिखिए। [wait 6 seconds] जिन्होंने येस लिखा, ग्रेट।",
+   "caption": "Aapke saath bhi hua hai? Chat mein YES likhiye. [wait 6 seconds] Jinhone YES likha, great.",
+   "show": [{"what": "card: Type YES", "on": "Chat mein YES"}],
+   "pencil": [{"do": "underline", "at": "YES", "on": "YES likhiye"}],
+   "chat": {"at": "card: Type YES"},
+   "clip": {"file": "my-work.mp4", "on": "Aapke saath", "seconds": 3}
+  },
+  {
+   "slide": 7, "join": true, "mood": "quiet",
+   "say": "फ़ोन उठाइए, और क्यूआर स्कैन कीजिए। [wait 10 seconds] टोकन सिर्फ़ पाँच सौ रुपये है।",
+   "caption": "Phone uthaiye, aur QR scan kijiye. [wait 10 seconds] Token sirf ₹500 hai.",
+   "big_qr": {"on": "scan kijiye"},
+   "pencil": [
+    {"do": "write", "text": "Take your time", "where": "qr_screen", "on": "scan kijiye", "delay": 2},
+    {"do": "underline", "at": "₹500", "on": "sirf ₹500"}
+   ]
+  }
+ ]
+}

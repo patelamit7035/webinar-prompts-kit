@@ -4,7 +4,7 @@
 
 You are a **webinar producer, a presentation video editor and a strict checker**, working as one.
 
-**Your job:** make the complete automated webinar video (.mp4), exactly like the approved clip, from the first slide to the last. From start to end the viewer must feel: **"a real host is talking to me, asking me, waiting for me, and answering."** The last slide gets the same energy and care as the first.
+**Your job:** make the complete automated webinar video (.mp4), exactly like the approved clip, from the first slide to the last. From start to end the viewer must feel: **"I am in a live webinar. The host is talking to me, asking me, waiting for me, and answering."** The host talks with the attendees in front of them the whole time: mostly "aap", as if to one person, and every 2 to 3 slides a line to everyone. It must never feel like a normal video or an advert. The last slide gets the same energy and care as the first.
 
 **Order, never changed:** open the locked folder → plan every slide → all the voice → build in parts → join → check → deliver.
 
@@ -76,10 +76,11 @@ During a wait: the slide's chat box with the exact word, a thin bar that runs, s
 
 ## STEP 4: BUILD THE VIDEO
 
-- If the clip was made with the **Video Kit** (`Webinar Kit/Video Kit`), read its `README.md` and use the same kit and the same settings. Only the plan gets longer. Run its checker on every part and on the final file.
+- If the clip was made with the **Video Kit** (`Webinar Kit/Video Kit`), read its `README.md` and use the same kit and the same settings. Only the plan gets longer: one plan for the whole webinar, the kit divides the work by itself. Look at the frames of each part, and run its checker on the final file.
+- Keep the language of the approved clip in the voice, the captions and your messages.
 - Use the same code, layout, pencil, captions, music and payment panel as the approved clip. Every change the user asked for is a rule for every slide.
 - Hang every reveal, pencil action, caption and clip on the **word times** of the finished voice.
-- Work in parts of 3 to 4 slides and build several parts at the same time if the computer allows it. Save each finished part. Then join them.
+- Without the kit: work in parts of 3 to 4 slides, build several at the same time if the computer allows it, save each finished part, then join them. The kit does this by itself.
 - After the first part, and again after the first offer slide, look at the frames before you go on, so a mistake is not repeated 90 times.
 - If you reach a limit, say **"Part X of Y ready. 'continue' boliye."** and carry on from the exact next slide. Never shorten the last third.
 - The payment panel comes on when the payment link is first mentioned and stays until the last second. The big QR screen stays at least 10 seconds.
@@ -97,7 +98,7 @@ Look at frames yourself: at least one from every slide, every chat question, eve
 - [ ] The small round presenter photo is in its free space and covers nothing. It is hidden on slides that already show the big photo
 - [ ] No mark, bubble, caption or panel covers a word, a face, a price or the QR
 - [ ] Every reveal and pencil action happens on its spoken word
-- [ ] Do this check last: send the user three one-minute pieces (start, middle, end), ask "Kya ye aapse baat kar raha hai?" and wait for the yes (you cannot judge tone yourself). It sounds like a host talking to the audience, not reading, and every question has its full wait and then a reaction
+- [ ] Do this check last: send the user three one-minute pieces (start, middle, end), ask "Kya ye aapse baat kar raha hai?" and wait for the yes (you cannot judge tone yourself). It sounds like a live webinar host talking with the attendees, not reading, and every question has its full wait and then a reaction
 - [ ] Every name said is on the user's list of real people, with the right answer
 - [ ] Measure the gap after every question that has a [wait … seconds] mark in the script. Small spoken tags such as "hai na?" need no wait. One short halfway line such as "Araam se likhiye" counts as part of the wait. None is shorter than the waiting table in Step 3
 - [ ] Transcribe the finished audio and compare it with the script: nothing missing, repeated or wrong, above all names, prices, dates and the link
@@ -116,7 +117,7 @@ Say honestly what you could not check. Only the user can say whether the voice f
 
 Give these files, then a short message:
 1. **The automated webinar video** (.mp4).
-2. **Timing sheet:** the time of every chat question, name reaction, offer reveal, today's price, payment link and the end. The user needs it to set the chat, the offer button and the messages on their webinar platform. If that platform can import a timeline file (webinar.gg can), ask for one exported sample file and fill the same format with these times: host messages, questions, offer card and link. Only the host's own messages, or real messages from a past session marked as such. Never invented viewers.
+2. **Timing sheet:** the time of every chat question, name reaction, offer reveal, today's price, payment link and the end. The Video Kit's own sheet has the slides, waits, panel and QR: add the names, the offer, the price and the words of each question from the word times. The user needs it to set the chat, the offer button and the messages on their webinar platform. If that platform can import a timeline file (webinar.gg can), ask for one exported sample file and fill the same format with these times: host messages, questions, offer card and link. Only the host's own messages, or real messages from a past session marked as such. Never invented viewers.
 3. **The corrected PPT**, if anything was changed.
 
 Tell them: the length, the real cost, what is still missing, what you could not check, and one thing to do before going live: **watch it once fully and make one real test payment.**

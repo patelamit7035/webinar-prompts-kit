@@ -1,0 +1,13 @@
+numpy<2.4
+numba>=0.61 ; sys_platform == "darwin" and platform_machine == "arm64"
+opencv-python-headless
+pillow
+python-pptx
+pymupdf
+fonttools
+rapidocr-onnxruntime
+zxing-cpp
+segno
+imageio-ffmpeg
+mlx-whisper ; sys_platform == "darwin" and platform_machine == "arm64"
+faster-whisper ; sys_platform != "darwin" or platform_machine != "arm64"

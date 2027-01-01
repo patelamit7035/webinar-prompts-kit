@@ -11,7 +11,7 @@ How to start
 2. Open Claude Code in the Claude desktop app and start a new chat.
 3. Choose this folder as the working folder.
 4. Type: Follow Prompt 1 fully. Start now.
-5. Turn on your mic and answer the 7 questions.
+5. Turn on your mic and answer the 7 questions in your own language: Hindi, English, Marathi, Gujarati or any other.
 
 After the PPT
 - Something not right? Say what to change.

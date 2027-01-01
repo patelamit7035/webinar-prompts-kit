@@ -8,7 +8,7 @@ Open a new chat in Claude Code (in the Claude desktop app), choose an empty fold
 
 > Download https://github.com/patelamit7035/webinar-prompts-kit into this folder. Then follow Prompt 1 fully. Start now.
 
-Turn on your mic and answer the 7 questions.
+Turn on your mic and answer the 7 questions in your own language: Hindi, English, Marathi, Gujarati or any other.
 
 | Step | Type this | You get |
 |---|---|---|
